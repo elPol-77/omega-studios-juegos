@@ -1,0 +1,123 @@
+{
+  "formato": 1,
+  "launcher": {
+    "version": "0.1.1",
+    "url": "https://github.com/elPol-77/omega-studios-juegos/releases/download/launcher-v0.1.1/OmegaLauncher-Instalador.exe"
+  },
+  "juegos": [
+    {
+      "id": "pesadilla",
+      "nombre": "Pesadilla",
+      "subtitulo": "Director's Cut",
+      "texto": "Son las 03:00, mamá no está en su cuarto y la noche se repite. Cinco despertares en la misma casa, cada vez un poco más extraña, con La Presencia siguiéndote de habitación en habitación.",
+      "datos": [
+        "Terror en primera persona",
+        "Un jugador",
+        "+16"
+      ],
+      "estado": "proximamente",
+      "aviso": "La demo llega el 25 de diciembre",
+      "carpeta": "Pesadilla",
+      "descarga": null,
+      "web": null,
+      "arte": {
+        "portada": "assets/pesadilla_portada.jpg",
+        "titulo": "assets/pesadilla_titulo.png",
+        "fondo": "assets/pesadilla_fondo.jpg",
+        "velo": "assets/pesadilla_velo.webp",
+        "video": "assets/pesadilla_puerta.mp4",
+        "videoSigueDescarga": true,
+        "acento": "#e2000c",
+        "base": "#0a0102",
+        "estilo": "cinta"
+      }
+    },
+    {
+      "id": "buzz",
+      "nombre": "Buzz! Ultimate",
+      "subtitulo": "",
+      "texto": "El concurso de preguntas vuelve. La pantalla es el plató y tu móvil es el pulsador: escanea el código, elige personaje y sé el primero en contestar.",
+      "datos": [
+        "Concurso de preguntas",
+        "Multijugador",
+        "Se juega con el móvil"
+      ],
+      "estado": "disponible",
+      "aviso": "Se juega en línea, sin instalar nada",
+      "carpeta": "Buzz Ultimate",
+      "descarga": null,
+      "web": "https://thebuzzgame.es",
+      "arte": {
+        "portada": "assets/buzz_portada.jpg",
+        "titulo": "assets/buzz_titulo.png",
+        "fondo": "assets/buzz_fondo.jpg",
+        "personaje": "assets/buzz_presentador.webp",
+        "acento": "#e0201b",
+        "base": "#0b0a2a",
+        "estilo": "pulsador"
+      }
+    }
+  ],
+  "proyectos": [
+    {
+      "saga": "Pesadilla",
+      "nombre": "Pesadilla en Navidad",
+      "seccion": "Cine",
+      "tipo": "Corto",
+      "imagen": "assets/navidad.jpg",
+      "enlaces": [
+        [
+          "Ver el corto",
+          "https://www.youtube.com/watch?v=--dGfVyuTks"
+        ],
+        [
+          "Tráiler",
+          "https://www.youtube.com/watch?v=MvhUYLhwCmI"
+        ]
+      ]
+    },
+    {
+      "saga": "Pesadilla",
+      "nombre": "Director's Cut",
+      "seccion": "Videojuegos",
+      "tipo": "Videojuego",
+      "imagen": "assets/pesadilla_portada.jpg",
+      "juego": "pesadilla"
+    },
+    {
+      "saga": "Buzz!",
+      "nombre": "Buzz! Ultimate",
+      "seccion": "Videojuegos",
+      "tipo": "Videojuego",
+      "imagen": "assets/buzz_portada.jpg",
+      "juego": "buzz"
+    },
+    {
+      "saga": "The Leader",
+      "nombre": "The Leader",
+      "seccion": "Cine",
+      "tipo": "Teaser",
+      "imagen": "assets/leader.jpg",
+      "enlaces": [
+        [
+          "Ver el teaser",
+          "https://www.youtube.com/watch?v=JMq64TEgTr0"
+        ]
+      ]
+    },
+    {
+      "saga": "La Secta",
+      "nombre": "La Secta",
+      "seccion": "Música",
+      "tipo": "elPol, con YKNW Records",
+      "imagen": "assets/secta.jpg"
+    },
+    {
+      "saga": "Podcast",
+      "nombre": "Podcast de Omega Studios",
+      "seccion": "Podcasts",
+      "tipo": "Próximamente",
+      "bloqueado": true
+    }
+  ]
+}
