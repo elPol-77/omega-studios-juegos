@@ -1,8 +1,10 @@
 {
   "formato": 1,
   "launcher": {
-    "version": "0.1.1",
-    "url": "https://github.com/elPol-77/omega-studios-juegos/releases/download/launcher-v0.1.1/OmegaLauncher-Instalador.exe"
+    "version": "0.2.0",
+    "url": "https://github.com/elPol-77/omega-studios-juegos/releases/download/launcher-v0.2.0/OmegaLauncher-Instalador.exe",
+    "bytes": 118249068,
+    "sha256": "4c57af75cda9e8a0d32c495e2ca7f09282b51631856ead4fdb4961295630cced"
   },
   "juegos": [
     {
@@ -31,31 +33,6 @@
         "base": "#0a0102",
         "estilo": "cinta"
       }
-    },
-    {
-      "id": "buzz",
-      "nombre": "Buzz! Ultimate",
-      "subtitulo": "",
-      "texto": "El concurso de preguntas vuelve. La pantalla es el plató y tu móvil es el pulsador: escanea el código, elige personaje y sé el primero en contestar.",
-      "datos": [
-        "Concurso de preguntas",
-        "Multijugador",
-        "Se juega con el móvil"
-      ],
-      "estado": "disponible",
-      "aviso": "Se juega en línea, sin instalar nada",
-      "carpeta": "Buzz Ultimate",
-      "descarga": null,
-      "web": "https://thebuzzgame.es",
-      "arte": {
-        "portada": "assets/buzz_portada.jpg",
-        "titulo": "assets/buzz_titulo.png",
-        "fondo": "assets/buzz_fondo.jpg",
-        "personaje": "assets/buzz_presentador.webp",
-        "acento": "#e0201b",
-        "base": "#0b0a2a",
-        "estilo": "pulsador"
-      }
     }
   ],
   "proyectos": [
@@ -83,14 +60,6 @@
       "tipo": "Videojuego",
       "imagen": "assets/pesadilla_portada.jpg",
       "juego": "pesadilla"
-    },
-    {
-      "saga": "Buzz!",
-      "nombre": "Buzz! Ultimate",
-      "seccion": "Videojuegos",
-      "tipo": "Videojuego",
-      "imagen": "assets/buzz_portada.jpg",
-      "juego": "buzz"
     },
     {
       "saga": "The Leader",
