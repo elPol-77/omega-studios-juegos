@@ -21,14 +21,14 @@
       "aviso": "",
       "carpeta": "Pesadilla",
       "descarga": {
-        "version": "0.1.0",
+        "version": "0.1.1",
         "ejecutable": "Pesadilla.exe",
-        "bytesInstalado": 2910461178,
+        "bytesInstalado": 2920991722,
         "partes": [
           {
-            "url": "https://github.com/elPol-77/omega-studios-juegos/releases/download/pesadilla-v0.1.0/pesadilla-0.1.0.zip",
-            "bytes": 1334490435,
-            "sha256": "70d614fbe86b53db5af41d941bea3731a826bd358fa06e0f4bf1bd38cee00de4"
+            "url": "https://github.com/elPol-77/omega-studios-juegos/releases/download/pesadilla-v0.1.1/pesadilla-0.1.1.zip",
+            "bytes": 1338027476,
+            "sha256": "acaea24935e518e928b200db860675afbb8a2a29a01f101374b26a93dcc2dc44"
           }
         ]
       },
