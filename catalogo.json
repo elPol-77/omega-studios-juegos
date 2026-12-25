@@ -1,10 +1,10 @@
 {
   "formato": 1,
   "launcher": {
-    "version": "0.2.0",
-    "url": "https://github.com/elPol-77/omega-studios-juegos/releases/download/launcher-v0.2.0/OmegaLauncher-Instalador.exe",
-    "bytes": 118249068,
-    "sha256": "4c57af75cda9e8a0d32c495e2ca7f09282b51631856ead4fdb4961295630cced"
+    "version": "0.2.1",
+    "url": "https://github.com/elPol-77/omega-studios-juegos/releases/download/launcher-v0.2.1/OmegaLauncher-Instalador.exe",
+    "bytes": 118249709,
+    "sha256": "e8713074657a55fe075565449579dba304937f80b23d231800ea34784d2b1b38"
   },
   "juegos": [
     {
@@ -18,7 +18,7 @@
         "+16"
       ],
       "estado": "proximamente",
-      "aviso": "La demo llega el 25 de diciembre",
+      "aviso": "Disponible hoy a las 18:00 (hora de España)",
       "carpeta": "Pesadilla",
       "descarga": null,
       "web": null,
@@ -32,7 +32,8 @@
         "acento": "#e2000c",
         "base": "#0a0102",
         "estilo": "cinta"
-      }
+      },
+      "estreno": "2026-12-25T18:00:00+01:00"
     }
   ],
   "proyectos": [
