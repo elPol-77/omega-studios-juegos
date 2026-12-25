@@ -17,10 +17,21 @@
         "Un jugador",
         "+16"
       ],
-      "estado": "proximamente",
-      "aviso": "Disponible hoy a las 18:00 (hora de España)",
+      "estado": "disponible",
+      "aviso": "",
       "carpeta": "Pesadilla",
-      "descarga": null,
+      "descarga": {
+        "version": "0.1.0",
+        "ejecutable": "Pesadilla.exe",
+        "bytesInstalado": 2910461178,
+        "partes": [
+          {
+            "url": "https://github.com/elPol-77/omega-studios-juegos/releases/download/pesadilla-v0.1.0/pesadilla-0.1.0.zip",
+            "bytes": 1334490435,
+            "sha256": "70d614fbe86b53db5af41d941bea3731a826bd358fa06e0f4bf1bd38cee00de4"
+          }
+        ]
+      },
       "web": null,
       "arte": {
         "portada": "assets/pesadilla_portada.jpg",
@@ -32,8 +43,7 @@
         "acento": "#e2000c",
         "base": "#0a0102",
         "estilo": "cinta"
-      },
-      "estreno": "2026-12-25T18:00:00+01:00"
+      }
     }
   ],
   "proyectos": [
