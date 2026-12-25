@@ -1,0 +1,43 @@
+# Abre a una hora exacta un juego que ya está subido en borrador, aunque el PC del estudio esté apagado.
+name: Estreno
+run-name: Estreno
+on:
+  workflow_dispatch:
+    inputs:
+      id: { required: true, type: string }
+      version: { required: true, type: string }
+      hora: { required: true, type: string }
+      descarga: { required: true, type: string }
+permissions: { contents: write }
+concurrency: { group: estreno, cancel-in-progress: true }
+jobs:
+  abrir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      R: ${{ github.repository }}
+      ID: ${{ inputs.id }}
+      V: ${{ inputs.version }}
+      HORA: ${{ inputs.hora }}
+      D: ${{ inputs.descarga }}
+    steps:
+      - name: Comprobar lo subido
+        run: |
+          set -euo pipefail
+          gh release view "$ID-v$V" -R "$R" --json assets > v.json
+          jq -e --argjson d "$D" '[.assets[]|{n:.name,s:.size,h:.digest}] as $a | $d.partes | length > 0 and all(.[]; . as $p | any($a[]; .n == ($p.url|split("/")|last) and .s == $p.bytes and .h == "sha256:" + $p.sha256))' v.json
+      - name: Esperar la hora y abrir
+        run: |
+          set -uo pipefail
+          t=$(date -d "$HORA" +%s); while [ "$(date +%s)" -lt "$t" ]; do q=$((t-$(date +%s))); sleep $((q>30?30:q)); done
+          bien() { for i in $(seq 1 12); do "$@" && return 0; echo "reintento $i"; sleep 5; done; return 1; }
+          publicar() { gh release edit "$ID-v$V" -R "$R" --draft=false --latest=false; }
+          responde() { jq -r '.partes[].url' <<< "$D" | while read -r u; do curl -sfIL -o /dev/null "$u" || exit 1; done; }
+          catalogo() {
+            gh api "repos/$R/contents/catalogo.json" > c.json || return 1
+            jq -r .content c.json | base64 -d | jq --arg id "$ID" --argjson d "$D" '.juegos |= map(if .id == $id then (. + {estado:"disponible",aviso:"",descarga:$d} | del(.estreno)) else . end)' > n.json || return 1
+            jq -e '.formato == 1 and (.juegos|length) > 0' n.json > /dev/null || return 1
+            gh api -X PUT "repos/$R/contents/catalogo.json" -f message="Actualiza el catálogo" -f sha="$(jq -r .sha c.json)" -f content="$(base64 -w0 n.json)" --jq .commit.sha
+          }
+          bien publicar && bien responde && bien catalogo && date
