@@ -34,7 +34,7 @@
       },
       "web": null,
       "arte": {
-        "portada": "assets/pesadilla_portada.jpg",
+        "portada": "https://raw.githubusercontent.com/elPol-77/omega-studios-juegos/main/imagenes/pesadilla_portada_demo.jpg",
         "titulo": "assets/pesadilla_titulo.png",
         "fondo": "assets/pesadilla_fondo.jpg",
         "velo": "assets/pesadilla_velo.webp",
@@ -69,7 +69,7 @@
       "nombre": "Director's Cut",
       "seccion": "Videojuegos",
       "tipo": "Videojuego",
-      "imagen": "assets/pesadilla_portada.jpg",
+      "imagen": "https://raw.githubusercontent.com/elPol-77/omega-studios-juegos/main/imagenes/pesadilla_portada_demo.jpg",
       "juego": "pesadilla"
     },
     {
